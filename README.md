@@ -50,10 +50,23 @@ großflächig sichtbar weich.
 | `solar-kollektoren.jpg` | 595 px | Galerie, Solar |
 | alle übrigen | 300–336 px | Galerie, Splits (bewusst klein eingesetzt) |
 
+**Wie damit umgegangen wird:** Nur das Duschfoto trägt eine Vollbild-Fläche
+(Startseite). Alle fünf Unterseiten teilen sich stattdessen einen gemeinsamen
+Kopf (`.pagehead`): dunkle Fläche, ein echtes Foto bei 30 % Deckkraft mit
+gebackener Weichzeichnung, darüber die Wellen-Höhenlinien aus dem Logo
+(`img/wellen-textur.svg`). So liest sich die geringe Auflösung als gewollte
+Tiefenunschärfe statt als Pixelbrei — und jede Unterseite hat einen Hintergrund,
+statt leer zu wirken. Die Hintergründe liegen als `img/bg-*.jpg` (1400 × 620) vor.
+
+Das Lagerfoto lag vorher als Vollbild-Hero auf der Leistungsseite und war dort
+sichtbar matschig (958 px auf 1440 px gestreckt). Es sitzt jetzt im Service-Block
+bei knapp 700 px Anzeigebreite — dort ist es scharf.
+
 **Empfehlung:** ein halber Tag Fotograf (Ausstellung + zwei Baustellen + Team).
-KI-Bilder wären hier falsch — es geht um konkrete, real existierende Bäder.
-Die Seite ist so gebaut, dass Bilder nur unter gleichem Dateinamen ausgetauscht
-werden müssen.
+KI-Bilder wären hier falsch — es geht um konkrete, real existierende Bäder;
+ein generisches KI-Bad würde dem Versprechen „das ist unsere Arbeit" widersprechen
+und neben den echten Fotos sofort auffallen. Die Seite ist so gebaut, dass Bilder
+nur unter gleichem Dateinamen ausgetauscht werden müssen.
 
 ## Vor dem Livegang zu klären
 

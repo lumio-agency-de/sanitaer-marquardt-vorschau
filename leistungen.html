@@ -49,17 +49,16 @@
 <main id="inhalt">
 
   <!-- ============ SEITENKOPF ============ -->
-  <section class="hero" style="min-height:66svh">
-    <div class="hero__media">
-      <img src="img/lager-werkstatt.jpg" alt="Ersatzteillager und Werkstatt der Marquardt GmbH" fetchpriority="high" width="1400" height="1400">
+  <section class="sec on-deep pagehead">
+    <div class="pagehead__media" aria-hidden="true">
+      <img src="img/bg-leistungen.jpg" alt="" width="1400" height="620">
     </div>
-    <div class="hero__scrim"></div>
-    <div class="hero__inner">
-      <span class="eyebrow hero__eyebrow">Betriebliche Leistungen</span>
-      <h1 class="hero__title" style="font-size:clamp(2.2rem,5.4vw,4.4rem)">
+    <div class="sechead">
+      <span class="eyebrow">Betriebliche Leistungen</span>
+      <h1 class="hero__title" style="font-size:clamp(2.2rem,5.4vw,4.4rem); margin-top:1.3rem; max-width:16ch">
         Unsere Einsatzgebiete:<br><span class="script">Neubau, Umbau, Sanierung</span>
       </h1>
-      <p class="hero__sub">
+      <p class="sechead__lead" style="margin-top:1.8rem">
         Was in einem Haus mit Wasser, Gas, Wärme oder Blech zu tun hat, machen wir —
         planen, einbauen, warten, reparieren.
       </p>
@@ -195,14 +194,24 @@
 
   <!-- ============ SERVICE ============ -->
   <section class="sec on-deep">
-    <div class="sechead">
-      <span class="eyebrow reveal">Unser Service</span>
-      <h2 class="sechead__title reveal" data-delay="60">Nach dem Einbau hört es bei uns nicht auf.</h2>
-      <p class="sechead__lead reveal" data-delay="120">
-        Der größte Teil unserer Arbeit passiert in Häusern, die wir schon kennen.
-        Vier Dinge, für die Sie uns anrufen können — auch wenn wir die Anlage nicht
-        selbst eingebaut haben.
-      </p>
+    <div class="split">
+      <div>
+        <span class="eyebrow reveal">Unser Service</span>
+        <h2 class="split__title reveal" data-delay="60" style="margin-top:1.3rem">
+          Nach dem Einbau hört es bei uns nicht auf.
+        </h2>
+        <div class="split__body reveal" data-delay="120">
+          <p>
+            Der größte Teil unserer Arbeit passiert in Häusern, die wir schon kennen.
+            Vier Dinge, für die Sie uns anrufen können — auch wenn wir die Anlage nicht
+            selbst eingebaut haben.
+          </p>
+        </div>
+      </div>
+      <div class="split__media reveal-img">
+        <img src="img/lager-werkstatt.jpg" alt="Ersatzteillager mit sortierten Sichtlagerkästen in der Werkstatt" loading="lazy" width="958" height="958">
+        <p class="split__cap">Das eigene Ersatzteillager im Haus</p>
+      </div>
     </div>
 
     <div class="steps">

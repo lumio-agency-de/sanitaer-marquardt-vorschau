@@ -489,6 +489,28 @@ h1,h2,h3,h4{
 .steps__t{ margin-top:.7rem; font-size:1.28rem; letter-spacing:-.02em; }
 .steps__d{ margin-top:.6rem; font-size:.95rem; color:rgba(220,230,245,.72); }
 
+/* =========================================================================
+   Seitenkopf der Unterseiten
+   Alle fünf Unterseiten teilen denselben Kopf: dunkle Fläche, ein echtes Foto
+   als weiche Tiefenebene und die Wellen-Höhenlinien aus dem Logo. Die Fotos
+   liegen nur bei 300–958 px vor — deshalb sind sie bewusst weichgezeichnet und
+   auf 30 % gesetzt: so lesen sie sich als Tiefenschärfe statt als Pixelbrei.
+   ========================================================================= */
+.pagehead{
+  position:relative; overflow:hidden;
+  padding-top:clamp(8rem,15vw,11.5rem);
+}
+.pagehead__media{ position:absolute; inset:0; z-index:-2; pointer-events:none; }
+.pagehead__media img{ opacity:.30; }
+.pagehead__media::after{
+  content:""; position:absolute; inset:0;
+  background:linear-gradient(to bottom, rgba(4,23,63,.70) 0%, rgba(4,23,63,.46) 42%, rgba(4,23,63,.92) 100%);
+}
+.pagehead::after{
+  content:""; position:absolute; inset:0; z-index:-1; pointer-events:none;
+  background:url("../img/wellen-textur.svg") center bottom / cover no-repeat;
+}
+
 /* --- Zeitleiste: die Jahreszahlen hängen an der Wasserlinie --- */
 .zeit{
   max-width:var(--maxw); margin:clamp(2.6rem,6vw,4.6rem) auto 0;
@@ -605,7 +627,7 @@ h1,h2,h3,h4{
 }
 .field input, .field textarea, .field select{
   width:100%; padding:.9rem 1rem;
-  background:rgba(255,255,255,.05);
+  background:rgba(4,23,63,.42);
   border:1px solid var(--line-deep); border-radius:4px;
   color:#fff; font-family:var(--sans); font-size:1rem;
   transition:border-color 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
